@@ -1,0 +1,20 @@
+{
+  "name": "rag-pipeline",
+  "version": "1.0.0",
+  "description": "Learning Rag ",
+  "license": "ISC",
+  "author": "Darshan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@qdrant/js-client-rest": "^1.20.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
